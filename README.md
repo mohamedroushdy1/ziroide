@@ -63,6 +63,23 @@ See [SECURITY.md](./SECURITY.md) and [PRIVACY.md](./PRIVACY.md) for full details
 
 ---
 
+## 📊 Exact Language & Integration Scope
+
+To keep capabilities 100% transparent:
+
+| Feature / Language | Support Level in v1.0.0 |
+| :--- | :--- |
+| **Dart / Flutter** | Full live **Dart Language Server (LSP)** while typing + `dart analyze` across open and closed files (requires Dart/Flutter SDK on `PATH`). |
+| **JavaScript / JSON** | Full syntax validation via V8 parser (`vm.Script`) & `JSON.parse` across open and closed files (ESM files use structural bracket validation). |
+| **TypeScript** | Full compiler diagnostics (`tsc --noEmit`) when `tsconfig.json` and local `tsc` exist in the project. |
+| **Python / CSS / C-like** | Structural bracket & block validation across open and closed files (full external linter like `py_compile` / `ruff` is not bundled). |
+| **VSIX Extensions** | Supports editor themes, grammars, and snippet packages; complex VS Code extension host APIs are not guaranteed. |
+| **Blender 3D MCP** | Connects to a local Blender MCP socket when Blender + the MCP bridge add-on are running. |
+
+See [TESTING.md](./TESTING.md), [SECURITY.md](./SECURITY.md), and [PRIVACY.md](./PRIVACY.md) for automated test coverage (33 suites / 490 tests) and security details.
+
+---
+
 ## 🧭 Quick Start
 
 1. Download and launch **ZERO IDE** (Installer or Portable).

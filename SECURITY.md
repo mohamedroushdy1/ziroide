@@ -24,8 +24,8 @@ Get-FileHash -Algorithm SHA256 .\ZERO.IDE.Setup.1.0.0.exe
    - All AI-generated Markdown and HTML responses rendered in the chat UI are sanitized via **DOMPurify** before DOM insertion.
 4. **Pre-Turn Checkpoints (`.zero-backups`)**:
    - Before modifying project files, ZERO IDE creates turn-scoped backup snapshots (covering both disk files and unsaved editor buffers) for 1-click rollback.
-5. **Local API Key Handling**:
-   - Provider API keys are stored locally on the user's machine and transmitted only to the AI provider endpoint configured by the user.
+5. **OS-Encrypted API Key Storage (`safeStorage` / DPAPI)**:
+   - Provider API keys entered in ZERO IDE are encrypted via Electron's `safeStorage` (Windows DPAPI) before being persisted locally (`enc:...`), and are transmitted only to the AI provider endpoint explicitly configured by the user.
 
 ## Reporting a Vulnerability
 
