@@ -49,6 +49,12 @@ It combines a responsive Monaco-powered editor with **dual autonomous AI engines
 | **ZERO IDE Setup 1.0.0.exe** | Standard Windows installation with Start Menu & Desktop shortcuts | [Download Installer](https://github.com/mohamedroushdy1/ziroide/releases/latest/download/ZERO.IDE.Setup.1.0.0.exe) |
 | **ZERO IDE 1.0.0.exe** | Running directly from any folder or USB without installing | [Download Portable](https://github.com/mohamedroushdy1/ziroide/releases/latest/download/ZERO.IDE.1.0.0.exe) |
 
+### SHA-256 Checksums (v1.0.0)
+- `ZERO.IDE.Setup.1.0.0.exe`: `E4915AB3CA86A336730270B1C141CDDF7184488B0A0395CCF8B373DD44965B36`
+- `ZERO.IDE.1.0.0.exe`: `EC2067E571EFCF3E28D2A774BAC26A04AAFB00D259BDCD602E4F4C10AF83974C`
+
+See [SECURITY.md](./SECURITY.md) and [PRIVACY.md](./PRIVACY.md) for full details on path isolation, local API key storage, and Google Sign-In session sync.
+
 ### System Requirements
 - **OS:** Windows 10 / Windows 11 (64-bit)
 - **RAM:** 4 GB minimum (8 GB+ recommended)
